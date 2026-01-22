@@ -14,6 +14,6 @@ Add it to your `config/deps.yml`.
     projects:
 +     - name: cosmos-zmk-module
 +       remote: rianadon
-        revision: main
-        import: config/deps.yml
++       revision: main
++       import: config/deps.yml
 ```
